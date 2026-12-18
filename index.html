@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>吴芳 · AIGC 工作流专家 & AI 商业视觉制作人</title>
+  <meta name="description" content="吴芳个人作品集：AI 商业产品渲染、AI 胶片时尚大片、品牌视觉设计、IP 设计、影视创作与 AIGC 自动化工作流。" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background:#F6F5F0; color:#161618; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; -webkit-font-smoothing:antialiased; }
+    .font-editorial { font-family:"Georgia","Songti SC","STSong","Noto Serif SC",serif; }
+    .art-img { transition:transform .7s cubic-bezier(.22,1,.36,1), opacity .5s; }
+    .art-frame:hover .art-img { transform:scale(1.04); }
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity .8s ease, transform .8s cubic-bezier(.22,1,.36,1); }
+    .reveal.in { opacity:1; transform:none; }
+    .tab-btn.active { background:#161618; color:#fff; border-color:#161618; }
+    .no-scrollbar::-webkit-scrollbar { display:none; }
+    #lightbox img { transition:opacity .25s; }
+    @media print {
+      header, .no-print, #lightbox, #project-modal { display:none !important; }
+      body { background:#fff !important; }
+      .reveal { opacity:1 !important; transform:none !important; }
+      section { break-inside:avoid; padding-top:1.5rem !important; padding-bottom:1.5rem !important; }
+    }
+  </style>
+</head>
+<body class="selection:bg-stone-900 selection:text-white">
+
+  <!-- 导航 -->
+  <header class="sticky top-0 z-40 bg-[#F6F5F0]/90 backdrop-blur-md border-b border-stone-300/80">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+      <a href="#top" class="flex items-baseline gap-2.5">
+        <span class="text-base font-semibold tracking-[0.22em] uppercase">WU FANG</span>
+        <span class="hidden sm:inline text-[11px] text-stone-500 tracking-widest uppercase">Commercial Visuals & AIGC</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-stone-600">
+        <a href="#work" class="hover:text-black transition">作品集</a>
+        <a href="#process" class="hover:text-black transition">创作流程</a>
+        <a href="#pipelines" class="hover:text-black transition">工程项目</a>
+        <a href="#competencies" class="hover:text-black transition">核心能力</a>
+        <a href="#resume" class="hover:text-black transition">履历</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button onclick="window.print()" class="hidden sm:inline-block text-xs tracking-widest uppercase text-stone-600 hover:text-black px-3 py-2 transition">打印简历</button>
+        <a href="#contact" class="text-xs uppercase tracking-[0.18em] border border-stone-900 px-4 py-2 hover:bg-stone-900 hover:text-white transition">联系合作</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="max-w-6xl mx-auto px-6 pt-14 pb-20 md:pt-20 md:pb-24">
+    <div class="grid md:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div class="md:col-span-7 space-y-6 reveal">
+        <div class="inline-flex items-center gap-2.5 text-xs uppercase tracking-[0.22em] text-stone-500">
+          <span class="w-6 h-[1px] bg-stone-400"></span>AIGC Workflow Architect · AI Visual Producer
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-[52px] font-light leading-[1.18] tracking-tight text-stone-950">
+          以商业摄影的审美精度，<br />重构 <span class="font-semibold">AIGC 工业化视觉生产</span>。
+        </h1>
+        <p class="text-stone-600 text-base md:text-[16.5px] leading-relaxed max-w-xl">
+          你好，我是<strong class="text-stone-900 font-semibold">吴芳</strong>。复合型 AIGC 视觉创作者与自动化工作流开发者，兼具 500 强企业营销策划与头部商业摄影机构实战背景。精通商业级产品视觉、AI 时尚大片、品牌视觉与短片全流程制作，以及基于 ComfyUI、Remotion、Playwright 的本地自动化生产与分发体系。
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <span class="text-xs px-3 py-1.5 bg-white border border-stone-300 text-stone-700">AIGC 工作流专家</span>
+          <span class="text-xs px-3 py-1.5 bg-white border border-stone-300 text-stone-700">AI 商业视觉制作人</span>
+          <span class="text-xs px-3 py-1.5 bg-white border border-stone-300 text-stone-700">新媒体技术运营主管</span>
+        </div>
+        <div class="grid grid-cols-4 gap-5 pt-6 border-t border-stone-300 max-w-xl">
+          <div><div class="font-editorial text-3xl sm:text-4xl text-stone-950"><span data-count="37">0</span></div><div class="text-xs text-stone-500 mt-1">精选商业作品</div></div>
+          <div><div class="font-editorial text-3xl sm:text-4xl text-stone-950">-<span data-count="60">0</span>%</div><div class="text-xs text-stone-500 mt-1">成片制作周期</div></div>
+          <div><div class="font-editorial text-3xl sm:text-4xl text-stone-950"><span data-count="3">0</span>×</div><div class="text-xs text-stone-500 mt-1">短片交付提速</div></div>
+          <div><div class="font-editorial text-3xl sm:text-4xl text-stone-950">+<span data-count="25">0</span>%</div><div class="text-xs text-stone-500 mt-1">视频完播率</div></div>
+        </div>
+        <div class="flex gap-3 pt-2 no-print">
+          <a href="#work" class="text-xs uppercase tracking-[0.16em] bg-stone-900 text-white px-5 py-3 hover:bg-stone-700 transition">浏览作品 ↓</a>
+          <a href="#contact" class="text-xs uppercase tracking-[0.16em] border border-stone-400 px-5 py-3 hover:border-stone-900 transition">合作咨询</a>
+        </div>
+      </div>
+      <div class="md:col-span-5 reveal">
+        <div class="bg-white p-4 sm:p-5 border border-stone-300/90 shadow-[0_18px_45px_-24px_rgba(0,0,0,0.22)]">
+          <div class="aspect-[4/5] bg-[#FAFAFA] border border-stone-200/80 overflow-hidden">
+            <img src="./assets/photo.jpg" alt="吴芳形象照" class="w-full h-full object-cover object-top" />
+          </div>
+          <div class="flex justify-between items-center pt-3.5 text-[11px] tracking-[0.16em] uppercase text-stone-500">
+            <span>FIG. 01 — WU FANG</span><span>XIAMEN / ZHANGZHOU</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品走马灯 -->
+  <div class="border-y border-stone-300 bg-white overflow-hidden py-4 no-print">
+    <div id="marquee" class="flex gap-4 w-max animate-[scroll_60s_linear_infinite]"></div>
+  </div>
+  <style>@keyframes scroll { from { transform:translateX(0) } to { transform:translateX(-50%) } } #marquee:hover { animation-play-state:paused; }</style>
+
+  <!-- 作品集 -->
+  <section id="work" class="max-w-6xl mx-auto px-6 py-20">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
+      <div>
+        <p class="font-editorial italic text-sm text-stone-500 mb-1.5">Selected Works · AI Commercial Visuals</p>
+        <h2 class="text-3xl md:text-4xl font-light tracking-tight">精选商业视觉作品集</h2>
+      </div>
+      <span class="text-xs text-stone-500 tracking-wider">点击作品进入全屏灯箱 · 支持 ← → 键切换</span>
+    </div>
+
+    <div id="tabs" class="flex gap-2 overflow-x-auto no-scrollbar mb-12 pb-1 no-print"></div>
+    <div id="series-wrap" class="space-y-24"></div>
+  </section>
+
+  <!-- 更多创作方向 -->
+  <section id="explore" class="max-w-6xl mx-auto px-6 py-20 border-t border-stone-300">
+    <div class="mb-12 reveal">
+      <p class="font-editorial italic text-sm text-stone-500 mb-1.5">Beyond Product · Creative Directions</p>
+      <h2 class="text-3xl md:text-4xl font-light tracking-tight">多元创作方向</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6" id="explore-grid"></div>
+  </section>
+
+  <!-- 创作流程 -->
+  <section id="process" class="max-w-6xl mx-auto px-6 py-20 border-t border-stone-300">
+    <div class="mb-12 reveal">
+      <p class="font-editorial italic text-sm text-stone-500 mb-1.5">How I Work · From Brief to Delivery</p>
+      <h2 class="text-3xl md:text-4xl font-light tracking-tight">AI 商业视觉创作流程</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 border-t border-l border-stone-300 bg-white">
+      <div class="p-6 border-r border-b border-stone-300 reveal"><div class="font-editorial text-3xl text-stone-300">01</div><h3 class="font-semibold mt-3">需求拆解</h3><p class="text-xs text-stone-600 mt-2 leading-relaxed">品牌调性、卖点与投放场景分析，输出情绪板与视觉关键词。</p></div>
+      <div class="p-6 border-r border-b border-stone-300 reveal"><div class="font-editorial text-3xl text-stone-300">02</div><h3 class="font-semibold mt-3">美术设定</h3><p class="text-xs text-stone-600 mt-2 leading-relaxed">以摄影布光逻辑设计光比、焦段、色调与构图，锁定模特/产品资产。</p></div>
+      <div class="p-6 border-r border-b border-stone-300 reveal"><div class="font-editorial text-3xl text-stone-300">03</div><h3 class="font-semibold mt-3">AI 生成</h3><p class="text-xs text-stone-600 mt-2 leading-relaxed">Midjourney / Flux 探索 + ComfyUI 控制（Depth、Canny、IC-Light）保证产品保真。</p></div>
+      <div class="p-6 border-r border-b border-stone-300 reveal"><div class="font-editorial text-3xl text-stone-300">04</div><h3 class="font-semibold mt-3">精修放大</h3><p class="text-xs text-stone-600 mt-2 leading-relaxed">局部重绘、材质与 Logo 修正，Tiled Upscale 直出印刷级分辨率。</p></div>
+      <div class="p-6 border-r border-b border-stone-300 reveal"><div class="font-editorial text-3xl text-stone-300">05</div><h3 class="font-semibold mt-3">交付分发</h3><p class="text-xs text-stone-600 mt-2 leading-relaxed">多尺寸适配电商与社媒，可延展为 AI 视频并自动化矩阵分发。</p></div>
+    </div>
+  </section>
+
+  <!-- 工程项目 -->
+  <section id="pipelines" class="max-w-6xl mx-auto px-6 py-20 border-t border-stone-300">
+    <div class="mb-12 reveal">
+      <p class="font-editorial italic text-sm text-stone-500 mb-1.5">AIGC Workflows & Automation Engineering</p>
+      <h2 class="text-3xl md:text-4xl font-light tracking-tight">核心工作流与自动化工程项目</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6" id="pipeline-grid"></div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section id="competencies" class="max-w-6xl mx-auto px-6 py-20 border-t border-stone-300">
+    <div class="mb-12 reveal">
+      <p class="font-editorial italic text-sm text-stone-500 mb-1.5">Core Competencies</p>
+      <h2 class="text-3xl md:text-4xl font-light tracking-tight">核心专业技能矩阵</h2>
+    </div>
+    <div class="grid md:grid-cols-3 border-t border-l border-stone-300 bg-white">
+      <div class="p-8 border-r border-b border-stone-300 flex flex-col justify-between reveal">
+        <div><span class="font-editorial text-xs text-stone-400 tracking-widest">01 / MULTIMODAL AIGC</span>
+          <h3 class="text-lg font-semibold mt-2 mb-4">AIGC 视觉与多模态生成</h3>
+          <div class="flex flex-wrap gap-1.5 mb-5">
+            <span class="text-[11px] px-2 py-1 bg-stone-100">Midjourney</span><span class="text-[11px] px-2 py-1 bg-stone-100">Flux</span><span class="text-[11px] px-2 py-1 bg-stone-100">Ideogram</span><span class="text-[11px] px-2 py-1 bg-stone-100">ComfyUI</span><span class="text-[11px] px-2 py-1 bg-stone-100">Runway</span><span class="text-[11px] px-2 py-1 bg-stone-100">Kling</span><span class="text-[11px] px-2 py-1 bg-stone-100">Minimax</span><span class="text-[11px] px-2 py-1 bg-stone-100">Doubao Voice / TTS</span>
+          </div></div>
+        <div class="pt-4 border-t border-stone-200 text-xs text-stone-500 leading-relaxed"><strong class="text-stone-800">交付标准：</strong>建立商业产品摄影、角色一致性控制与分镜生成的标准化 SOP。</div>
+      </div>
+      <div class="p-8 border-r border-b border-stone-300 flex flex-col justify-between reveal">
+        <div><span class="font-editorial text-xs text-stone-400 tracking-widest">02 / ENGINEERING & OPS</span>
+          <h3 class="text-lg font-semibold mt-2 mb-4">工程开发与流程自动化</h3>
+          <div class="flex flex-wrap gap-1.5 mb-5">
+            <span class="text-[11px] px-2 py-1 bg-stone-100">Python</span><span class="text-[11px] px-2 py-1 bg-stone-100">Playwright</span><span class="text-[11px] px-2 py-1 bg-stone-100">PySide6</span><span class="text-[11px] px-2 py-1 bg-stone-100">React</span><span class="text-[11px] px-2 py-1 bg-stone-100">Vite</span><span class="text-[11px] px-2 py-1 bg-stone-100">TypeScript</span><span class="text-[11px] px-2 py-1 bg-stone-100">Tailwind CSS</span><span class="text-[11px] px-2 py-1 bg-stone-100">Remotion</span><span class="text-[11px] px-2 py-1 bg-stone-100">LiteLLM</span>
+          </div></div>
+        <div class="pt-4 border-t border-stone-200 text-xs text-stone-500 leading-relaxed"><strong class="text-stone-800">交付标准：</strong>实现代码驱动视频批量渲染、本地模型调度及多平台自动矩阵分发。</div>
+      </div>
+      <div class="p-8 border-r border-b border-stone-300 flex flex-col justify-between reveal">
+        <div><span class="font-editorial text-xs text-stone-400 tracking-widest">03 / COMMERCIAL AESTHETICS</span>
+          <h3 class="text-lg font-semibold mt-2 mb-4">视听后期与商业美学控制</h3>
+          <div class="flex flex-wrap gap-1.5 mb-5">
+            <span class="text-[11px] px-2 py-1 bg-stone-100">DaVinci Resolve</span><span class="text-[11px] px-2 py-1 bg-stone-100">After Effects</span><span class="text-[11px] px-2 py-1 bg-stone-100">商业布光</span><span class="text-[11px] px-2 py-1 bg-stone-100">光学构图</span><span class="text-[11px] px-2 py-1 bg-stone-100">3D CGI 渲染规范</span><span class="text-[11px] px-2 py-1 bg-stone-100">色彩管理</span>
+          </div></div>
+        <div class="pt-4 border-t border-stone-200 text-xs text-stone-500 leading-relaxed"><strong class="text-stone-800">交付标准：</strong>把控成片电影感影调、商业材质细节与高转化率视听节奏。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 履历 -->
+  <section id="resume" class="max-w-6xl mx-auto px-6 py-20 border-t border-stone-300">
+    <div class="grid md:grid-cols-12 gap-12">
+      <div class="md:col-span-4 md:sticky md:top-28 self-start space-y-6">
+        <div><p class="font-editorial italic text-sm text-stone-500 mb-1.5">Curriculum Vitae</p><h2 class="text-3xl md:text-4xl font-light tracking-tight">工作与教育履历</h2></div>
+        <p class="text-sm text-stone-600 leading-relaxed">具备极强的自驱力与前沿技术敏锐度，擅长跨学科整合“商业摄影美学 + 生成式 AI + 自动化编程”，能独立闭环从方案设计、技术开发到商业交付的全流程。</p>
+        <div class="pt-4 border-t border-stone-300 space-y-2 text-xs text-stone-600">
+          <div><span class="text-stone-400 mr-2">城市</span> 厦门 / 漳州（支持远程与异地办公）</div>
+          <div><span class="text-stone-400 mr-2">邮箱</span> wufang@example.com</div>
+          <div><span class="text-stone-400 mr-2">电话</span> 138-XXXX-XXXX</div>
+          <div><span class="text-stone-400 mr-2">代码</span> github.com/your-repo</div>
+        </div>
+        <button onclick="window.print()" class="no-print inline-flex items-center gap-2 text-xs uppercase tracking-[0.16em] bg-stone-900 text-white px-5 py-3 hover:bg-stone-700 transition">打印 / 保存 PDF 简历 ↓</button>
+      </div>
+      <div class="md:col-span-8 divide-y divide-stone-300">
+        <div class="pb-10 reveal">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-3"><div><h3 class="text-xl font-semibold text-stone-950">多媒体与 AI 内容工作室</h3><p class="text-sm text-stone-600 mt-0.5">创始人 / AIGC 工作流架构师</p></div><span class="font-editorial text-sm text-stone-500">2024.06 – 至今</span></div>
+          <ul class="space-y-2.5 text-sm text-stone-600 leading-relaxed list-disc list-outside ml-4">
+            <li><strong class="text-stone-900 font-medium">搭建商业视觉工业化管线：</strong>研发并落地基于 Midjourney、Flux 与 ComfyUI 的商业产品视觉与 3D 质感渲染工作流，制定从提示词工程、ControlNet 姿态与光影控制到高分辨率重绘的 SOP，商业成片整体制作周期缩短 60% 以上。</li>
+            <li><strong class="text-stone-900 font-medium">主导 AI 短剧与商业短片交付：</strong>统筹多部商业微短剧及品牌概念宣传片的剧本拆解、AI 角色资产锁定、动态视频生成（Runway / Kling）与 DaVinci Resolve 精剪调色，单条短片全流程交付效率提升 3 倍。</li>
+            <li><strong class="text-stone-900 font-medium">自研自动化矩阵分发工具：</strong>使用 Python、Playwright 与 PySide6 开发跨平台短视频批量上传与分发桌面客户端，打通自动登录保持、标签填充与定时发布链路。</li>
+          </ul>
+        </div>
+        <div class="py-10 reveal">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-3"><div><h3 class="text-xl font-semibold text-stone-950">知名汽车销售服务有限公司</h3><p class="text-sm text-stone-600 mt-0.5">新媒体运营与视频制作主管</p></div><span class="font-editorial text-sm text-stone-500">2023.12 – 2024.05</span></div>
+          <ul class="space-y-2.5 text-sm text-stone-600 leading-relaxed list-disc list-outside ml-4">
+            <li><strong class="text-stone-900 font-medium">全渠道短视频矩阵统筹：</strong>负责 4S 店全平台新媒体账号内容规划与运营，主导选题、实景布光拍摄、剪辑调色与付费投流测试，月均稳定产出营销视频 30 条以上。</li>
+            <li><strong class="text-stone-900 font-medium">视觉创意测试与线索转化优化：</strong>开展多组前 3 秒黄金钩子（Hook）与视听节奏 A/B 测试，平均完播率提升 25%，有效降低 CPL。</li>
+            <li><strong class="text-stone-900 font-medium">门店拍摄与直播视觉标准化：</strong>建立门店内景、展厅车姿布光与主播视听呈现标准，提升区域矩阵整体质感。</li>
+          </ul>
+        </div>
+        <div class="py-10 reveal">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-3"><div><h3 class="text-xl font-semibold text-stone-950">头部商业视觉与摄影机构</h3><p class="text-sm text-stone-600 mt-0.5">资深视觉研发与商业摄影指导</p></div><span class="font-editorial text-sm text-stone-500">2021.08 – 2023.11</span></div>
+          <ul class="space-y-2.5 text-sm text-stone-600 leading-relaxed list-disc list-outside ml-4">
+            <li><strong class="text-stone-900 font-medium">商业布光与构图体系实战：</strong>负责商业人像、产品静物与广告级布光方案研发与现场执行，掌握焦段光学特性、复杂光比控制与色彩管理流程。</li>
+            <li><strong class="text-stone-900 font-medium">标准化视觉教程与内训输出：</strong>将布光、修图与色彩科学拆解为标准化实训课程，为传统美学向 AIGC 迁移奠定基础。</li>
+          </ul>
+        </div>
+        <div class="pt-10 reveal">
+          <div class="text-xs uppercase tracking-[0.2em] text-stone-400 mb-3">Education</div>
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1"><div><h3 class="text-lg font-semibold text-stone-950">全日制高等院校（待替换具体院校名称）</h3><p class="text-sm text-stone-600 mt-0.5">数字媒体技术 / 视觉传达 / 计算机相关专业</p></div><span class="font-editorial text-sm text-stone-500">201X.09 – 202X.06</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <footer id="contact" class="bg-stone-950 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-end">
+      <div>
+        <p class="font-editorial italic text-sm text-stone-400 mb-3">Get in Touch</p>
+        <h2 class="text-3xl sm:text-4xl font-light leading-snug">期待与你探讨<br/>商业视觉创作与 AIGC 落地方案。</h2>
+        <p class="text-sm text-stone-400 mt-4">承接：AI 产品渲染 · AI 时尚大片 · 品牌视觉 · IP 设计 · AI 短片 · AIGC 工作流搭建</p>
+      </div>
+      <div class="space-y-3 text-sm md:text-right">
+        <div><a href="mailto:wufang@example.com" class="text-xl underline underline-offset-4 hover:text-stone-300">wufang@example.com</a></div>
+        <div class="text-stone-300">138-XXXX-XXXX</div>
+        <div><a href="https://github.com/your-repo" target="_blank" class="text-stone-300 hover:text-white">GitHub ↗</a></div>
+        <div class="text-xs text-stone-500 pt-6">© 2026 WU FANG · XIAMEN / ZHANGZHOU</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 灯箱 -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/92 backdrop-blur-sm p-4 sm:p-8" onclick="if(event.target===this) closeLightbox()">
+    <button onclick="closeLightbox()" class="absolute top-5 right-6 text-white/70 hover:text-white text-2xl z-10">✕</button>
+    <button onclick="stepLightbox(-1)" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl flex items-center justify-center z-10">‹</button>
+    <button onclick="stepLightbox(1)" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl flex items-center justify-center z-10">›</button>
+    <div class="max-w-5xl w-full flex flex-col md:flex-row items-center gap-6 md:gap-10">
+      <div class="bg-white p-2 sm:p-2.5 shadow-2xl"><img id="lb-img" src="" alt="" class="max-h-[78vh] max-w-[80vw] md:max-w-[60vw] w-auto object-contain" /></div>
+      <div class="text-white max-w-xs space-y-3 text-center md:text-left">
+        <div id="lb-series" class="text-[11px] uppercase tracking-[0.2em] text-stone-400"></div>
+        <h3 id="lb-title" class="text-xl font-medium"></h3>
+        <p id="lb-desc" class="text-sm text-stone-300 leading-relaxed"></p>
+        <div id="lb-counter" class="text-xs font-editorial text-stone-400 pt-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 工程项目弹窗 -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/65 backdrop-blur-sm p-4" onclick="if(event.target===this) closeProjectModal()">
+    <div class="bg-[#F6F5F0] border border-stone-300 max-w-2xl w-full p-6 sm:p-9 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closeProjectModal()" class="absolute top-6 right-6 text-stone-400 hover:text-black text-xl leading-none">✕</button>
+      <div id="pm-tag" class="text-[11px] uppercase tracking-[0.2em] text-stone-500 mb-2"></div>
+      <h3 id="pm-title" class="text-2xl font-medium text-stone-950 mb-5"></h3>
+      <div class="space-y-4 text-sm text-stone-700 leading-relaxed">
+        <div><strong class="text-stone-950">项目背景：</strong><span id="pm-bg"></span></div>
+        <div><strong class="text-stone-950">核心方案与技术栈：</strong><span id="pm-tech"></span></div>
+        <div class="p-4 bg-white border-l-2 border-stone-900 text-stone-800"><strong class="text-stone-950">量化成果：</strong><span id="pm-result"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const A = './assets/';
+    // ============ 作品数据（修改文案只需改这里） ============
+    const SERIES = [
+      {
+        id: 'pzh', cat: 'render', no: '01', accent: 'text-red-900/70',
+        en: 'Eastern Luxury Skincare · Product Render',
+        title: '片仔癀 · 灵芝臻致美肌水',
+        desc: '中式东方奢护美学：精准控制磨砂红玻璃透光渐变与金属瓶盖高光，以竹编暖灯、枝影与红果构图呈现高端国货辨识度。',
+        cols: 'sm:grid-cols-3',
+        items: [
+          ['render-01.jpg', '《金纹映红》· 主视觉 KV', '竹编纹理、酸浆红果与红绳牵引，构建兼具艺术感与礼赠价值的主视觉。'],
+          ['render-02.jpg', '《竹灯温润》· 非遗光影陈设', '镂空竹编灯笼作暖光背景层次，还原瓶盖拉丝高光与东方雅奢氛围。'],
+          ['render-03.jpg', '《枝影红韵》· 极简留白', '暖杏色背景与红果枝桠呼应瓶身，突出磨砂通透感与烫金印字。'],
+        ]
+      },
+      {
+        id: 'frog', cat: 'render', no: '02', accent: 'text-amber-700/80',
+        en: 'Playful Childcare · Tactile Visuals',
+        title: '青蛙王子 · 轻润护手霜',
+        desc: '聚焦儿童护肤“轻润、柔嫩、童趣”卖点，晴空蓝与奶油黄高明度配色，结合膏体特写、海绵曲面、棉絮与木质玩具构建记忆点。',
+        cols: 'sm:grid-cols-2 lg:grid-cols-4',
+        items: [
+          ['render-04.jpg', '《云端轻润》· 膏体质地特写', '双管交汇定格奶油般细腻膏体，通透蓝调突出清爽不黏腻。'],
+          ['render-05.jpg', '《奶油柔肤》· 软绵包裹触感', '同色系鹅黄海绵曲面与柔和漫射光，直观传递温和亲肤体验。'],
+          ['render-06.jpg', '《童心悬浮》· 趣味平衡构成', '木陀螺、白毛线与双管重力平衡，提升电商首图点击吸引力。'],
+          ['render-07.jpg', '《暖绒童梦》· 手作氛围平拍', '蓬松棉絮与木质纽扣骰子点缀，强化母婴安心治愈调性。'],
+        ]
+      },
+      {
+        id: 'jj', cat: 'render', no: '03', accent: 'text-lime-700',
+        en: 'Botanical Body Care · Nature Scene',
+        title: 'John Jeff · 植萃洗护',
+        desc: '以森林逆光、苔藓与野花构建“自然植萃”叙事，草绿瓶身与环境同色呼应，浅景深营造清新通透的户外商业质感。',
+        cols: 'sm:grid-cols-3',
+        items: [
+          ['render-08.jpg', '《林间晨光》· 逆光主视觉', '树桩承托产品，晨光穿过草叶形成柔和光斑。'],
+          ['render-09.jpg', '《倚木而栖》· 斜构图', '倾倒于枯木之上的动态角度，增强画面叙事与张力。'],
+          ['render-10.jpg', '《苔野花开》· 生态陈列', '苔藓、野花与黄绿色调营造天然、温和的品牌认知。'],
+        ]
+      },
+      {
+        id: 'men', cat: 'fashion', no: '04', accent: 'text-sky-900/70',
+        en: 'AI Film Photography · Menswear Leather Tote',
+        title: '男士皮革托特包 · 海岸胶片大片',
+        desc: '以火山岩海岸为舞台的胶片质感时尚大片：保持模特面孔与包袋一致性，借海浪、礁石与侧逆光讲述“自由远行”的品牌故事。',
+        cols: 'sm:grid-cols-3',
+        items: [
+          ['men-bag-01.jpg', '面朝海浪', '背影构图，海浪与包袋形成动静对比。'],
+          ['men-bag-02.jpg', '礁石系鞋', '生活化抓拍，自然展示包袋容量与质感。'],
+          ['men-bag-03.jpg', '手握提手 · 细节', '特写皮革颗粒与水珠，强化材质卖点。'],
+          ['men-bag-04.jpg', '浪花之间', '俯拍白浪包裹礁石，戏剧化商品陈列。'],
+          ['men-bag-05.jpg', '静坐礁石', '自然光下的人物情绪特写。'],
+          ['men-bag-06.jpg', '火山岩倚坐', '高反差黑岩与亚麻衬衫的质感碰撞。'],
+          ['men-bag-07.jpg', '远眺', '广角留白，营造辽阔的品牌意境。'],
+          ['men-bag-08.jpg', '踏浪而行', '动态抓拍，胶片颗粒感与运动模糊。'],
+          ['men-bag-09.jpg', '肩背特写', '人物与产品同框的情绪肖像。'],
+        ]
+      },
+      {
+        id: 'women', cat: 'fashion', no: '05', accent: 'text-emerald-900/70',
+        en: 'AI Film Photography · Womenswear Hobo Bag',
+        title: '女士皮革腋下包 · 森林胶片大片',
+        desc: '蕨类森林与草地中的柔光叙事：白色针织与棕色皮革形成温柔对比，统一胶片色调与模特一致性，适配品牌 Lookbook 与社媒投放。',
+        cols: 'sm:grid-cols-3',
+        items: [
+          ['women-bag-01.jpg', '伸手取包 · 海报版', '品牌字标排版的 Campaign 主视觉。'],
+          ['women-bag-02.jpg', '皮革触感特写', '手部与荔枝纹皮革的质感细节。'],
+          ['women-bag-03.jpg', '林间漫步', '侧身行走的自然动态。'],
+          ['women-bag-04.jpg', '调整肩带', '近景展示包袋上身比例。'],
+          ['women-bag-05.jpg', '草地全身', '全身造型展示整体穿搭。'],
+          ['women-bag-06.jpg', '回眸', '斑驳树影下的情绪人像。'],
+          ['women-bag-07.jpg', '席地而坐', '松弛氛围中的生活方式表达。'],
+          ['women-bag-08.jpg', '蕨丛穿行', '低角度局部，强化行走韵律。'],
+          ['women-bag-09.jpg', '走向林缘', '大景别环境叙事，收尾镜头。'],
+        ]
+      },
+      {
+        id: 'aveli', cat: 'brand', no: '06', accent: 'text-stone-500',
+        en: 'Brand Identity · Home & Lifestyle',
+        title: 'AVELI · 家居生活品牌视觉',
+        desc: '“Made for a softer everyday.” 从 Logo 字标、VI 规范到包装、手提袋与空间场景海报的完整品牌视觉系统，以奶油白与暖灰营造柔软克制的生活美学。',
+        cols: 'sm:grid-cols-3',
+        items: [
+          ['cover-brand.jpg', 'Logo 字标', '几何化“V”字标，衬线与无衬线结合的品牌标识。'],
+          ['brand-05.jpg', '标志规范', '网格构成与安全区规范。'],
+          ['brand-02.jpg', '物料延展', '手提袋、名片与吊牌系统。'],
+          ['brand-04.jpg', '包装设计', '礼盒与开箱体验设计。'],
+          ['brand-01.jpg', '空间海报 · 客厅', '品牌主张与家居场景结合。'],
+          ['brand-03.jpg', '空间海报 · 卧室', '黑白分栏的杂志化版式。'],
+        ]
+      },
+    ];
+    const CATS = [['all','全部作品'],['render','AI 产品渲染'],['fashion','AI 胶片时尚大片'],['brand','品牌视觉设计']];
+    const EXPLORE = [
+      ['cover-ip.jpg', 'IP Character Design', 'IP 形象设计 · MOMO 小熊猫', '多角度三视图、表情包与周边延展的完整 IP 角色设定，保证 AI 生成的角色一致性。'],
+      ['cover-film.jpg', 'AI Film · Brand Short', '影视创作 · Never Stop Exploring', '户外品牌概念短片：分镜设计、角色资产锁定与 AI 视频生成，DaVinci 调色呈现电影感。'],
+      ['cover-space.jpg', 'Interior Visualization', '空间渲染 · 自然系客厅', '写实室内空间渲染，控制自然光入射与材质反射，适用于家居与地产宣发。'],
+    ];
+    const PROJECTS = [
+      { tag:'WORKFLOW ARCHITECTURE · 2024.08 – 2024.11', stack:'ComfyUI · Flux · SDXL', kpi:'周期缩短 60%+', title:'商业级 CGI 产品质感 ComfyUI 标准化工作流',
+        bg:'面向电商海报与高端产品宣发需求，解决常规文生图模型在产品边缘结构变形、材质反光失真及光影不统一的问题。',
+        tech:'基于 Flux 与 SDXL 搭建模块化 ComfyUI 管线，融合深度图（Depth）、边缘检测（Canny）与 IC-Light 重打光节点，配合 Tiled Upscale 与局部材质精修。',
+        result:'实现产品主体 100% 保真前提下的商业级环境光融合，形成可一键调用的棚拍级产品渲染模板库，达到商业印刷与高清投放标准。' },
+      { tag:'CODE-DRIVEN VIDEO PIPELINE · 2024.04 – 2024.07', stack:'React · Remotion · LiteLLM', kpi:'单日批量无人化出片', title:'AI 商业视觉与自动化短视频生成管线',
+        bg:'针对高频商业宣发中视频制作耗时久、人工剪辑重复度高的痛点，构建从结构化文案到成片渲染的端到端自动化流水线。',
+        tech:'React、TypeScript 与 Remotion 编写参数化动态视频组件（镜头推拉、动态字幕、音频波形同步）；LiteLLM 调度本地大模型并接入 Doubao Voice / TTS 完成多角色配音与时间轴对齐。',
+        result:'实现纯代码驱动的批量短视频无人化渲染，单日可稳定生成数十条符合商业发布标准的成片。' },
+      { tag:'MULTI-PLATFORM AUTOMATION · 2024.01 – 2024.03', stack:'Python · Playwright · PySide6', kpi:'单人运维数十个账号', title:'跨平台社交媒体自动化分发与运维系统',
+        bg:'解决多平台内容矩阵运营中频繁切换账号、手动填写文案标签及重复上传视频的低效问题。',
+        tech:'基于 Python 与 Playwright 构建自动化引擎，持久化管理各平台浏览器上下文与登录态；用 PySide6 封装批量导入、差异化标签配置、草稿预存与定时队列发布界面。',
+        result:'将耗时数小时的多平台分发流程压缩至数分钟的一键配置，单人稳定运维数十个社交媒体账号。' },
+    ];
+
+    // ============ 渲染 ============
+    const lbList = []; // 灯箱扁平列表
+    function renderGallery(filter = 'all') {
+      lbList.length = 0;
+      const wrap = document.getElementById('series-wrap');
+      wrap.innerHTML = SERIES.filter(s => filter === 'all' || s.cat === filter).map(s => {
+        const cards = s.items.map(([f, t, d], i) => {
+          const idx = lbList.push({ src: A + f, title: t, desc: d, series: s.title }) - 1;
+          return `<article class="group reveal">
+            <div class="art-frame bg-white p-2.5 border border-stone-300/90 shadow-sm cursor-pointer" onclick="openLightbox(${idx})">
+              <div class="aspect-[3/4] bg-stone-100 overflow-hidden"><img src="${A + f}" alt="${s.title} ${t}" loading="lazy" class="art-img w-full h-full object-cover"></div>
+            </div>
+            <div class="flex justify-between items-baseline mt-3"><h4 class="text-sm font-medium text-stone-900">${t}</h4><span class="font-editorial text-xs text-stone-400">${String(i+1).padStart(2,'0')} / ${String(s.items.length).padStart(2,'0')}</span></div>
+            <p class="text-xs text-stone-500 mt-1 leading-relaxed">${d}</p>
+          </article>`;
+        }).join('');
+        return `<div>
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 mb-8 border-b border-stone-300/80 reveal">
+            <div><span class="text-[11px] uppercase tracking-[0.22em] ${s.accent} font-medium">Series ${s.no} · ${s.en}</span>
+            <h3 class="text-2xl font-medium text-stone-950 mt-1">${s.title}</h3></div>
+            <p class="text-xs text-stone-600 max-w-md leading-relaxed">${s.desc}</p>
+          </div>
+          <div class="grid grid-cols-2 ${s.cols} gap-4 sm:gap-6">${cards}</div>
+        </div>`;
+      }).join('');
+      // 更多方向也加入灯箱
+      EXPLORE.forEach(([f, en, t, d], i) => { EXPLORE[i].idx = lbList.push({ src: A + f, title: t, desc: d, series: en }) - 1; });
+      observe();
+    }
+
+    function renderTabs() {
+      const el = document.getElementById('tabs');
+      el.innerHTML = CATS.map(([k, n]) => {
+        const c = k === 'all' ? SERIES.reduce((a, s) => a + s.items.length, 0) : SERIES.filter(s => s.cat === k).reduce((a, s) => a + s.items.length, 0);
+        return `<button data-k="${k}" class="tab-btn whitespace-nowrap text-xs tracking-wider px-4 py-2 border border-stone-300 bg-white hover:border-stone-900 transition ${k==='all'?'active':''}">${n} <span class="opacity-50 ml-1">${c}</span></button>`;
+      }).join('');
+      el.querySelectorAll('button').forEach(b => b.onclick = () => {
+        el.querySelectorAll('button').forEach(x => x.classList.remove('active'));
+        b.classList.add('active'); renderGallery(b.dataset.k); renderExplore();
+      });
+    }
+
+    function renderExplore() {
+      document.getElementById('explore-grid').innerHTML = EXPLORE.map(([f, en, t, d], i) => `
+        <article class="group cursor-pointer reveal" onclick="openLightbox(${EXPLORE[i].idx})">
+          <div class="art-frame bg-white p-2.5 border border-stone-300/90 shadow-sm"><div class="aspect-[16/10] overflow-hidden bg-stone-100"><img src="${A + f}" alt="${t}" loading="lazy" class="art-img w-full h-full object-cover"></div></div>
+          <span class="block text-[11px] uppercase tracking-[0.2em] text-stone-500 mt-4">${en}</span>
+          <h3 class="text-lg font-medium text-stone-950 mt-1">${t}</h3>
+          <p class="text-xs text-stone-500 mt-1.5 leading-relaxed">${d}</p>
+        </article>`).join('');
+      observe();
+    }
+
+    function renderPipelines() {
+      document.getElementById('pipeline-grid').innerHTML = PROJECTS.map((p, i) => `
+        <article onclick="openProjectModal(${i})" class="reveal cursor-pointer bg-white border border-stone-300 p-7 hover:border-stone-900 hover:shadow-md transition flex flex-col justify-between group">
+          <div><div class="flex justify-between items-center text-[11px] uppercase tracking-widest text-stone-500 mb-4"><span>${p.stack}</span><span class="font-editorial">${p.tag.split('· ')[1]}</span></div>
+          <h3 class="text-lg font-semibold text-stone-950 group-hover:underline underline-offset-4">${p.title}</h3>
+          <p class="text-sm text-stone-600 mt-3 leading-relaxed">${p.result}</p></div>
+          <div class="mt-6 pt-4 border-t border-stone-200 flex justify-between items-center text-xs font-medium text-stone-900"><span>${p.kpi}</span><span>查看详情 →</span></div>
+        </article>`).join('');
+    }
+
+    function renderMarquee() {
+      const picks = ['render-01','men-bag-05','render-04','women-bag-01','brand-01','render-08','men-bag-08','render-06','women-bag-06','brand-04','render-02','women-bag-03','render-10','men-bag-03'];
+      const html = picks.map(p => `<img src="${A + p}.jpg" alt="" loading="lazy" class="h-40 sm:h-48 w-auto object-cover">`).join('');
+      document.getElementById('marquee').innerHTML = html + html;
+    }
+
+    // ============ 灯箱 ============
+    let cur = 0;
+    function openLightbox(i) { cur = i; drawLB(); const lb = document.getElementById('lightbox'); lb.classList.remove('hidden'); lb.classList.add('flex'); document.body.style.overflow = 'hidden'; }
+    function drawLB() {
+      const it = lbList[cur], img = document.getElementById('lb-img');
+      img.style.opacity = 0; img.onload = () => img.style.opacity = 1; img.src = it.src; img.alt = it.title;
+      document.getElementById('lb-series').textContent = it.series;
+      document.getElementById('lb-title').textContent = it.title;
+      document.getElementById('lb-desc').textContent = it.desc;
+      document.getElementById('lb-counter').textContent = `${String(cur+1).padStart(2,'0')} / ${String(lbList.length).padStart(2,'0')}`;
+    }
+    function stepLightbox(d) { cur = (cur + d + lbList.length) % lbList.length; drawLB(); }
+    function closeLightbox() { const lb = document.getElementById('lightbox'); lb.classList.add('hidden'); lb.classList.remove('flex'); document.body.style.overflow = ''; }
+    let tx = 0;
+    document.getElementById('lightbox').addEventListener('touchstart', e => tx = e.touches[0].clientX, { passive: true });
+    document.getElementById('lightbox').addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) stepLightbox(dx < 0 ? 1 : -1); });
+
+    function openProjectModal(i) {
+      const p = PROJECTS[i];
+      ['tag','title','bg','tech','result'].forEach(k => document.getElementById('pm-' + k).textContent = p[k]);
+      const pm = document.getElementById('project-modal'); pm.classList.remove('hidden'); pm.classList.add('flex');
+    }
+    function closeProjectModal() { const pm = document.getElementById('project-modal'); pm.classList.add('hidden'); pm.classList.remove('flex'); }
+
+    document.addEventListener('keydown', e => {
+      if (!document.getElementById('lightbox').classList.contains('hidden')) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') stepLightbox(-1);
+        if (e.key === 'ArrowRight') stepLightbox(1);
+      } else if (e.key === 'Escape') closeProjectModal();
+    });
+
+    // ============ 动效 ============
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.08 });
+    function observe() { document.querySelectorAll('.reveal:not(.in)').forEach(el => io.observe(el)); }
+    function countUp() {
+      document.querySelectorAll('[data-count]').forEach(el => {
+        const end = +el.dataset.count, t0 = performance.now();
+        const tick = t => { const p = Math.min(1, (t - t0) / 1400); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(tick); };
+        requestAnimationFrame(tick);
+      });
+    }
+
+    renderTabs(); renderGallery(); renderExplore(); renderPipelines(); renderMarquee(); observe(); countUp();
+  </script>
+</body>
+</html>
